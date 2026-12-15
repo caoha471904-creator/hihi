@@ -1,0 +1,6 @@
+{
+  "name": "Maison Véra — Handmade Leather Wallets for Women",
+  "description": "Small-batch handmade full-grain and vegetable-tanned leather wallets crafted for women.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,25 @@
-<div align="center">
+# Maison Véra — Handmade Leather Wallets for Women (SPA)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A pure **HTML + CSS + JavaScript** Single Page Application (zero TypeScript, zero build step required) crafted for direct deployment on **GitHub Pages (Deploy from a branch)**.
 
-  <h1>Built with AI Studio</h2>
+## Directory Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```text
+├── index.html               # Pure HTML5 SPA shell
+├── styles/
+│   └── main.css             # Pure CSS design tokens & responsive layout
+├── scripts/
+│   ├── data.js              # Wallet catalog, leather swatches, craft & care content
+│   └── app.js               # Hash SPA router, filtering, monogramming, bag & checkout
+├── assets/
+│   └── images/              # Local wallet & atelier photography
+└── .nojekyll                 # Ensures GitHub Pages serves all static files as-is
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Deploy to GitHub Pages (Deploy from a branch)
 
-</div>
+1. Push all files (`index.html`, `styles/`, `scripts/`, `assets/`, `.nojekyll`) to your GitHub repository branch (e.g. `main`).
+2. Open your repository on GitHub and go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **Deploy from a branch**.
+4. Under **Branch**, select `main` and folder `/ (root)`, then click **Save**.
+5. After ~1 minute, your live storefront will be published at `https://<your-username>.github.io/<repo-name>/`.
